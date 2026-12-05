@@ -1036,6 +1036,7 @@ research discussions, knowledge sharing, and professional networking.
 
 ### 🔬 Research Interests
 
+`Artificial Intelligence`
 
 ---
 # 🔗 Connect
