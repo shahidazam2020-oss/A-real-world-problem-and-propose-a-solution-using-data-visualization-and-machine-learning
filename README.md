@@ -1036,7 +1036,7 @@ research discussions, knowledge sharing, and professional networking.
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence` · `Machine Learning`  · `Deep Learning`
+`Artificial Intelligence` · `Machine Learning`  · `Deep Learning` · `Healthcare AI`
 
 ---
 # 🔗 Connect
